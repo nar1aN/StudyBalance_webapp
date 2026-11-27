@@ -36,6 +36,6 @@ jobs:
 
       - name: Run unit tests
         env:
-          DATABASE_URL: sqlite:///:memory:
+          DATABASE_URL: 'sqlite:///:memory:'
           SECRET_KEY: ci-test-secret-not-for-production
         run: python -m pytest -q tests
